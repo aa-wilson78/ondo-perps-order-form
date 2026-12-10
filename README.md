@@ -1,0 +1,16 @@
+# Ondo Perps order form
+
+Take-home for Ondo Finance's Senior Product Designer, Design Systems role: the Perps order form reverse-engineered into design system pieces, improved, and taken to code.
+
+## Structure
+
+| Folder | What's in it |
+| --- | --- |
+| `tokens/` | Design tokens. W3C DTCG JSON is the source of truth; it builds to CSS custom properties and Figma variables. |
+| `src/` | React + TypeScript components (coming in deliverable D) |
+
+## Token principles
+
+- Code is the source of truth. Figma consumes the tokens.
+- Names follow `{namespace}-{context}-{target}-{modifiers}` in lowercase kebab-case, the convention I authored for Water Tower at Warner Bros. Discovery.
+- Core tokens are aliased only, never consumed directly. Handoff uses component tokens.
