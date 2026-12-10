@@ -1,0 +1,1381 @@
+{
+  "collections": {
+    "Core": {
+      "modes": [
+        "Value"
+      ],
+      "hiddenFromPublishing": true,
+      "variables": [
+        {
+          "name": "color/neutral/0",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-0)"
+          },
+          "values": {
+            "Value": "#ffffff"
+          }
+        },
+        {
+          "name": "color/neutral/50",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-50)"
+          },
+          "values": {
+            "Value": "#f0f0f0"
+          }
+        },
+        {
+          "name": "color/neutral/300",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-300)"
+          },
+          "values": {
+            "Value": "#b1b1b1"
+          }
+        },
+        {
+          "name": "color/neutral/600",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-600)"
+          },
+          "values": {
+            "Value": "#626262"
+          }
+        },
+        {
+          "name": "color/neutral/950",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-950)"
+          },
+          "values": {
+            "Value": "#141414"
+          }
+        },
+        {
+          "name": "color/neutral/50-alpha/0",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-50-alpha-0)"
+          },
+          "values": {
+            "Value": "#f0f0f000"
+          }
+        },
+        {
+          "name": "color/neutral/50-alpha/10",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-50-alpha-10)"
+          },
+          "values": {
+            "Value": "#f0f0f01a"
+          }
+        },
+        {
+          "name": "color/neutral/50-alpha/20",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-50-alpha-20)"
+          },
+          "values": {
+            "Value": "#f0f0f033"
+          }
+        },
+        {
+          "name": "color/neutral/50-alpha/30",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-50-alpha-30)"
+          },
+          "values": {
+            "Value": "#f0f0f04d"
+          }
+        },
+        {
+          "name": "color/neutral/50-alpha/40",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-neutral-50-alpha-40)"
+          },
+          "values": {
+            "Value": "#f0f0f066"
+          }
+        },
+        {
+          "name": "color/black",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-black)"
+          },
+          "values": {
+            "Value": "#000000"
+          }
+        },
+        {
+          "name": "color/green/500",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-green-500)"
+          },
+          "values": {
+            "Value": "#00b987"
+          }
+        },
+        {
+          "name": "color/red/500",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-red-500)"
+          },
+          "values": {
+            "Value": "#ff5250"
+          }
+        },
+        {
+          "name": "color/red/900",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "New. Dark red to back danger feedback, matched to the lightness of orange-900 (warning background).",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-red-900)"
+          },
+          "values": {
+            "Value": "#3e1514"
+          }
+        },
+        {
+          "name": "color/orange/200",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-orange-200)"
+          },
+          "values": {
+            "Value": "#ffbb93"
+          }
+        },
+        {
+          "name": "color/orange/900",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-orange-900)"
+          },
+          "values": {
+            "Value": "#3e2415"
+          }
+        },
+        {
+          "name": "color/purple/200",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-purple-200)"
+          },
+          "values": {
+            "Value": "#d4a5ff"
+          }
+        },
+        {
+          "name": "color/purple/900",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-purple-900)"
+          },
+          "values": {
+            "Value": "#450e78"
+          }
+        }
+      ]
+    },
+    "Constant": {
+      "modes": [
+        "Value"
+      ],
+      "variables": [
+        {
+          "name": "surface/base",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Panel background.",
+          "codeSyntax": {
+            "WEB": "var(--perps-surface-base)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/950"
+              }
+            }
+          }
+        },
+        {
+          "name": "surface/sunken",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Inputs and recessed controls.",
+          "codeSyntax": {
+            "WEB": "var(--perps-surface-sunken)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50-alpha/10"
+              }
+            }
+          }
+        },
+        {
+          "name": "surface/lit",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Raised or highlighted areas.",
+          "codeSyntax": {
+            "WEB": "var(--perps-surface-lit)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50-alpha/20"
+              }
+            }
+          }
+        },
+        {
+          "name": "surface/handle",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Draggable handles.",
+          "codeSyntax": {
+            "WEB": "var(--perps-surface-handle)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/0"
+              }
+            }
+          }
+        },
+        {
+          "name": "text/primary",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-text-primary)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/0"
+              }
+            }
+          }
+        },
+        {
+          "name": "text/secondary",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "Renamed from text-tertiary: there is no other secondary level.",
+          "codeSyntax": {
+            "WEB": "var(--perps-text-secondary)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/300"
+              }
+            }
+          }
+        },
+        {
+          "name": "text/muted",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "About 3:1 on surface-base. Below WCAG AA for small text; flagged by the contrast check.",
+          "codeSyntax": {
+            "WEB": "var(--perps-text-muted)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/600"
+              }
+            }
+          }
+        },
+        {
+          "name": "icon/primary",
+          "type": "COLOR",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-icon-primary)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/0"
+              }
+            }
+          }
+        },
+        {
+          "name": "icon/secondary",
+          "type": "COLOR",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-icon-secondary)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/300"
+              }
+            }
+          }
+        },
+        {
+          "name": "market/positive/background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-positive-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/green/500"
+              }
+            }
+          }
+        },
+        {
+          "name": "market/positive/text-inverted",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-positive-text-inverted)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/black"
+              }
+            }
+          }
+        },
+        {
+          "name": "market/positive/text-disabled",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-positive-text-disabled)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50-alpha/40"
+              }
+            }
+          }
+        },
+        {
+          "name": "market/negative/background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-negative-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/red/500"
+              }
+            }
+          }
+        },
+        {
+          "name": "market/negative/text-inverted",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-negative-text-inverted)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/black"
+              }
+            }
+          }
+        },
+        {
+          "name": "feedback/warning/text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-feedback-warning-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/orange/200"
+              }
+            }
+          }
+        },
+        {
+          "name": "feedback/warning/background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-feedback-warning-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/orange/900"
+              }
+            }
+          }
+        },
+        {
+          "name": "feedback/danger/text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-feedback-danger-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/red/500"
+              }
+            }
+          }
+        },
+        {
+          "name": "feedback/danger/background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-feedback-danger-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/red/900"
+              }
+            }
+          }
+        },
+        {
+          "name": "feedback/success/text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-feedback-success-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/green/500"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/ghost/background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-ghost-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50-alpha/0"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/ghost/background-selected",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-ghost-background-selected)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50-alpha/20"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/ghost/text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-ghost-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/300"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/subtle/background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-subtle-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50-alpha/30"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/subtle/background-disabled",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-subtle-background-disabled)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50-alpha/20"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/subtle/text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-subtle-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/0"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/solid/background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-solid-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/neutral/50"
+              }
+            }
+          }
+        },
+        {
+          "name": "action/solid/text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-solid-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/black"
+              }
+            }
+          }
+        },
+        {
+          "name": "spacing/none",
+          "type": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-spacing-none)"
+          },
+          "values": {
+            "Value": 0
+          }
+        },
+        {
+          "name": "spacing/2xs",
+          "type": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-spacing-2xs)"
+          },
+          "values": {
+            "Value": 4
+          }
+        },
+        {
+          "name": "spacing/xs",
+          "type": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-spacing-xs)"
+          },
+          "values": {
+            "Value": 8
+          }
+        },
+        {
+          "name": "spacing/m",
+          "type": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-spacing-m)"
+          },
+          "values": {
+            "Value": 16
+          }
+        },
+        {
+          "name": "spacing/l",
+          "type": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-spacing-l)"
+          },
+          "values": {
+            "Value": 24
+          }
+        },
+        {
+          "name": "spacing/xl",
+          "type": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-spacing-xl)"
+          },
+          "values": {
+            "Value": 32
+          }
+        },
+        {
+          "name": "radius/none",
+          "type": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-radius-none)"
+          },
+          "values": {
+            "Value": 0
+          }
+        },
+        {
+          "name": "radius/xs",
+          "type": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "description": "Half-step, for nested elements so corners stay concentric.",
+          "codeSyntax": {
+            "WEB": "var(--perps-radius-xs)"
+          },
+          "values": {
+            "Value": 4
+          }
+        },
+        {
+          "name": "radius/s",
+          "type": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-radius-s)"
+          },
+          "values": {
+            "Value": 8
+          }
+        },
+        {
+          "name": "radius/m",
+          "type": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-radius-m)"
+          },
+          "values": {
+            "Value": 16
+          }
+        },
+        {
+          "name": "radius/pill",
+          "type": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-radius-pill)"
+          },
+          "values": {
+            "Value": 999
+          }
+        },
+        {
+          "name": "motion/duration/fast",
+          "type": "FLOAT",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-motion-duration-fast)"
+          },
+          "values": {
+            "Value": 120
+          }
+        },
+        {
+          "name": "motion/duration/base",
+          "type": "FLOAT",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-motion-duration-base)"
+          },
+          "values": {
+            "Value": 200
+          }
+        },
+        {
+          "name": "motion/duration/slow",
+          "type": "FLOAT",
+          "scopes": [],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-motion-duration-slow)"
+          },
+          "values": {
+            "Value": 320
+          }
+        },
+        {
+          "name": "font/family/base",
+          "type": "STRING",
+          "scopes": [
+            "FONT_FAMILY"
+          ],
+          "description": "Gellix is linked in Figma as a trial font and can't ship in code. Inter is the fallback; open question for the team.",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-family-base)"
+          },
+          "values": {
+            "Value": "Gellix-TRIAL"
+          }
+        },
+        {
+          "name": "font/weight/medium",
+          "type": "FLOAT",
+          "scopes": [
+            "FONT_WEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-weight-medium)"
+          },
+          "values": {
+            "Value": 500
+          }
+        },
+        {
+          "name": "font/size/2xs",
+          "type": "FLOAT",
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-size-2xs)"
+          },
+          "values": {
+            "Value": 10
+          }
+        },
+        {
+          "name": "font/size/xs",
+          "type": "FLOAT",
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-size-xs)"
+          },
+          "values": {
+            "Value": 12
+          }
+        },
+        {
+          "name": "font/size/s",
+          "type": "FLOAT",
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-size-s)"
+          },
+          "values": {
+            "Value": 14
+          }
+        },
+        {
+          "name": "font/size/m",
+          "type": "FLOAT",
+          "scopes": [
+            "FONT_SIZE"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-size-m)"
+          },
+          "values": {
+            "Value": 16
+          }
+        },
+        {
+          "name": "font/line-height/default",
+          "type": "FLOAT",
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-line-height-default)"
+          },
+          "values": {
+            "Value": 132
+          }
+        },
+        {
+          "name": "font/line-height/tight",
+          "type": "FLOAT",
+          "scopes": [
+            "LINE_HEIGHT"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-font-line-height-tight)"
+          },
+          "values": {
+            "Value": 105
+          }
+        },
+        {
+          "name": "market/positive/background-hover",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: hover of market.positive.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-positive-background-hover)"
+          },
+          "values": {
+            "Value": "#00a372"
+          }
+        },
+        {
+          "name": "market/positive/background-pressed",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: pressed of market.positive.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-positive-background-pressed)"
+          },
+          "values": {
+            "Value": "#00a372"
+          }
+        },
+        {
+          "name": "market/positive/background-disabled",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: disabled of market.positive.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-positive-background-disabled)"
+          },
+          "values": {
+            "Value": "#999f9c"
+          }
+        },
+        {
+          "name": "market/negative/background-hover",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: hover of market.negative.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-negative-background-hover)"
+          },
+          "values": {
+            "Value": "#e6383b"
+          }
+        },
+        {
+          "name": "market/negative/background-pressed",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: pressed of market.negative.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-negative-background-pressed)"
+          },
+          "values": {
+            "Value": "#e6383b"
+          }
+        },
+        {
+          "name": "market/negative/background-disabled",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: disabled of market.negative.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-market-negative-background-disabled)"
+          },
+          "values": {
+            "Value": "#9e9594"
+          }
+        },
+        {
+          "name": "action/subtle/background-hover",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: hover of action.subtle.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-subtle-background-hover)"
+          },
+          "values": {
+            "Value": "#d1d1d14d"
+          }
+        },
+        {
+          "name": "action/subtle/background-pressed",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: pressed of action.subtle.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-subtle-background-pressed)"
+          },
+          "values": {
+            "Value": "#d1d1d14d"
+          }
+        },
+        {
+          "name": "action/solid/background-hover",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: hover of action.solid.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-solid-background-hover)"
+          },
+          "values": {
+            "Value": "#d1d1d1"
+          }
+        },
+        {
+          "name": "action/solid/background-pressed",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: pressed of action.solid.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-solid-background-pressed)"
+          },
+          "values": {
+            "Value": "#d1d1d1"
+          }
+        },
+        {
+          "name": "action/solid/background-disabled",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "Computed: disabled of action.solid.background",
+          "codeSyntax": {
+            "WEB": "var(--perps-action-solid-background-disabled)"
+          },
+          "values": {
+            "Value": "#f0f0f0"
+          }
+        }
+      ]
+    },
+    "Component": {
+      "modes": [
+        "Value"
+      ],
+      "variables": [
+        {
+          "name": "segmented-control/item/background-selected",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-segmented-control-item-background-selected)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Constant",
+                "name": "action/ghost/background-selected"
+              }
+            }
+          }
+        },
+        {
+          "name": "trade-cta/long-background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-trade-cta-long-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Constant",
+                "name": "market/positive/background"
+              }
+            }
+          }
+        },
+        {
+          "name": "trade-cta/short-background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-trade-cta-short-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Constant",
+                "name": "market/negative/background"
+              }
+            }
+          }
+        },
+        {
+          "name": "trade-cta/text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-trade-cta-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Constant",
+                "name": "market/positive/text-inverted"
+              }
+            }
+          }
+        },
+        {
+          "name": "chip/promo-text",
+          "type": "COLOR",
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-chip-promo-text)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/purple/200"
+              }
+            }
+          }
+        },
+        {
+          "name": "chip/promo-background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-chip-promo-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Core",
+                "name": "color/purple/900"
+              }
+            }
+          }
+        },
+        {
+          "name": "slider/thumb-background",
+          "type": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "description": "",
+          "codeSyntax": {
+            "WEB": "var(--perps-slider-thumb-background)"
+          },
+          "values": {
+            "Value": {
+              "alias": {
+                "collection": "Constant",
+                "name": "surface/handle"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
