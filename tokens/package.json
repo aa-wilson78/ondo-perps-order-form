@@ -1,0 +1,18 @@
+{
+  "name": "perps-tokens",
+  "version": "1.0.0",
+  "description": "Ondo Perps order form tokens: W3C DTCG source that builds to CSS custom properties and Figma variables, with a WCAG contrast check and a Figma drift check",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/contrast.mjs",
+    "reconcile": "node scripts/reconcile.mjs build/figma/variables.json figma-snapshot.json"
+  },
+  "author": "Aaron Wilson",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "culori": "^4.0.1",
+    "style-dictionary": "^4.4.0"
+  }
+}
