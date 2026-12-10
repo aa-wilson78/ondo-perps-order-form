@@ -1,0 +1,34 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Core palette. Aliased only, never consumed directly or published (governance rule). Values are the existing Ondo Perps palette, unchanged.",
+    "neutral": {
+      "0": { "$value": "#ffffff" },
+      "50": { "$value": "#f0f0f0" },
+      "300": { "$value": "#b1b1b1" },
+      "600": { "$value": "#626262" },
+      "950": { "$value": "#141414" },
+      "50-alpha": {
+        "0": { "$value": "#f0f0f000" },
+        "10": { "$value": "#f0f0f01a" },
+        "20": { "$value": "#f0f0f033" },
+        "30": { "$value": "#f0f0f04d" },
+        "40": { "$value": "#f0f0f066" }
+      }
+    },
+    "black": { "$value": "#000000" },
+    "green": { "500": { "$value": "#00b987" } },
+    "red": {
+      "500": { "$value": "#ff5250" },
+      "900": { "$value": "#3e1514", "$description": "New. Dark red to back danger feedback, matched to the lightness of orange-900 (warning background)." }
+    },
+    "orange": {
+      "200": { "$value": "#ffbb93" },
+      "900": { "$value": "#3e2415" }
+    },
+    "purple": {
+      "200": { "$value": "#d4a5ff" },
+      "900": { "$value": "#450e78" }
+    }
+  }
+}

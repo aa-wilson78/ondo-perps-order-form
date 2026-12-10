@@ -1,0 +1,21 @@
+{
+  "$description": "Component tokens only where a component differs from the semantic layer.",
+  "segmented-control": {
+    "item": {
+      "background-selected": { "$type": "color", "$value": "{action.ghost.background-selected}" }
+    }
+  },
+  "trade-cta": {
+    "long-background": { "$type": "color", "$value": "{market.positive.background}" },
+    "short-background": { "$type": "color", "$value": "{market.negative.background}" },
+    "text": { "$type": "color", "$value": "{market.positive.text-inverted}" }
+  },
+  "chip": {
+    "promo-text": { "$type": "color", "$value": "{color.purple.200}" },
+    "promo-background": { "$type": "color", "$value": "{color.purple.900}" }
+  },
+  "slider": {
+    "thumb-background": { "$type": "color", "$value": "{surface.handle}" },
+    "thumb-shadow": { "$type": "shadow", "$value": "{shadow.raised}" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "shadow": {
+    "$type": "shadow",
+    "raised": {
+      "$value": { "color": "#0000004d", "offsetX": "0px", "offsetY": "0px", "blur": "2px", "spread": "0px" }
+    }
+  }
+}

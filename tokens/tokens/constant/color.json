@@ -1,0 +1,63 @@
+{
+  "surface": {
+    "$type": "color",
+    "base": { "$value": "{color.neutral.950}", "$description": "Panel background." },
+    "sunken": { "$value": "{color.neutral.50-alpha.10}", "$description": "Inputs and recessed controls." },
+    "lit": { "$value": "{color.neutral.50-alpha.20}", "$description": "Raised or highlighted areas." },
+    "handle": { "$value": "{color.neutral.0}", "$description": "Draggable handles." }
+  },
+  "text": {
+    "$type": "color",
+    "primary": { "$value": "{color.neutral.0}" },
+    "secondary": { "$value": "{color.neutral.300}", "$description": "Renamed from text-tertiary: there is no other secondary level." },
+    "muted": { "$value": "{color.neutral.600}", "$description": "About 3:1 on surface-base. Below WCAG AA for small text; flagged by the contrast check." }
+  },
+  "icon": {
+    "$type": "color",
+    "primary": { "$value": "{color.neutral.0}" },
+    "secondary": { "$value": "{color.neutral.300}" }
+  },
+  "market": {
+    "$type": "color",
+    "positive": {
+      "background": { "$value": "{color.green.500}" },
+      "text-inverted": { "$value": "{color.black}" },
+      "text-disabled": { "$value": "{color.neutral.50-alpha.40}" }
+    },
+    "negative": {
+      "background": { "$value": "{color.red.500}" },
+      "text-inverted": { "$value": "{color.black}" }
+    }
+  },
+  "feedback": {
+    "$type": "color",
+    "warning": {
+      "text": { "$value": "{color.orange.200}" },
+      "background": { "$value": "{color.orange.900}" }
+    },
+    "danger": {
+      "text": { "$value": "{color.red.500}" },
+      "background": { "$value": "{color.red.900}" }
+    },
+    "success": {
+      "text": { "$value": "{color.green.500}" }
+    }
+  },
+  "action": {
+    "$type": "color",
+    "ghost": {
+      "background": { "$value": "{color.neutral.50-alpha.0}" },
+      "background-selected": { "$value": "{color.neutral.50-alpha.20}" },
+      "text": { "$value": "{color.neutral.300}" }
+    },
+    "subtle": {
+      "background": { "$value": "{color.neutral.50-alpha.30}" },
+      "background-disabled": { "$value": "{color.neutral.50-alpha.20}" },
+      "text": { "$value": "{color.neutral.0}" }
+    },
+    "solid": {
+      "background": { "$value": "{color.neutral.50}" },
+      "text": { "$value": "{color.black}" }
+    }
+  }
+}

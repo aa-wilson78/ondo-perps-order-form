@@ -1,0 +1,24 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "base": { "$value": ["Gellix", "Inter", "system-ui", "sans-serif"], "$description": "Gellix is linked in Figma as a trial font and can't ship in code. Inter is the fallback; open question for the team." }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "medium": { "$value": 500 }
+    },
+    "size": {
+      "$type": "dimension",
+      "2xs": { "$value": "10px" },
+      "xs": { "$value": "12px" },
+      "s": { "$value": "14px" },
+      "m": { "$value": "16px" }
+    },
+    "line-height": {
+      "$type": "number",
+      "default": { "$value": 1.32 },
+      "tight": { "$value": 1.05 }
+    }
+  }
+}

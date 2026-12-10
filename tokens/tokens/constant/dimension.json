@@ -1,0 +1,20 @@
+{
+  "spacing": {
+    "$type": "dimension",
+    "$description": "8px grid. 2xs (4) is a half-step allowed only inside compact components.",
+    "none": { "$value": "0px" },
+    "2xs": { "$value": "4px" },
+    "xs": { "$value": "8px" },
+    "m": { "$value": "16px" },
+    "l": { "$value": "24px" },
+    "xl": { "$value": "32px" }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": { "$value": "0px" },
+    "xs": { "$value": "4px", "$description": "Half-step, for nested elements so corners stay concentric." },
+    "s": { "$value": "8px" },
+    "m": { "$value": "16px" },
+    "pill": { "$value": "999px" }
+  }
+}
