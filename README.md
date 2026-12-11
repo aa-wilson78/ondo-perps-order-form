@@ -14,3 +14,7 @@ Take-home for Ondo Finance's Senior Product Designer, Design Systems role: the P
 - Code is the source of truth. Figma consumes the tokens.
 - Names follow `{namespace}-{context}-{target}-{modifiers}` in lowercase kebab-case, the convention I authored for Water Tower at Warner Bros. Discovery.
 - Core tokens are aliased only, never consumed directly. Handoff uses component tokens.
+
+## How this was built
+
+I used Claude for parts of this work. The git history shows the split: commits co-authored with Claude contain files Claude generated; commits under my name alone contain my own work.
