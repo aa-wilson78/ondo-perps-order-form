@@ -39,12 +39,12 @@
   --perps-radius-m: 16px;
   --perps-radius-pill: 999px;
   --perps-shadow-raised: 0px 0px 2px 0px #0000004d;
-  --perps-motion-duration-fast: 120ms;
-  --perps-motion-duration-base: 200ms;
-  --perps-motion-duration-slow: 320ms;
-  --perps-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --perps-motion-duration-fast: 130ms;
+  --perps-motion-duration-base: 230ms;
+  --perps-motion-duration-slow: 330ms;
+  --perps-motion-easing-standard: cubic-bezier(0.4, 0, 0, 1);
   --perps-motion-easing-enter: cubic-bezier(0, 0, 0, 1);
-  --perps-motion-easing-exit: cubic-bezier(0.3, 0, 1, 1);
+  --perps-motion-easing-exit: cubic-bezier(0.4, 0, 1, 1);
   --perps-font-family-base: Gellix, Inter, system-ui, sans-serif;
   --perps-font-weight-medium: 500;
   --perps-font-size-2xs: 10px;

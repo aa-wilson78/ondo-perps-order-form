@@ -926,7 +926,7 @@
             "WEB": "var(--perps-motion-duration-fast)"
           },
           "values": {
-            "Value": 120
+            "Value": 130
           }
         },
         {
@@ -938,7 +938,7 @@
             "WEB": "var(--perps-motion-duration-base)"
           },
           "values": {
-            "Value": 200
+            "Value": 230
           }
         },
         {
@@ -950,7 +950,7 @@
             "WEB": "var(--perps-motion-duration-slow)"
           },
           "values": {
-            "Value": 320
+            "Value": 330
           }
         },
         {
