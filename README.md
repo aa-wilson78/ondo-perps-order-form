@@ -4,6 +4,8 @@ Take-home for Ondo Finance's Senior Product Designer, Design Systems role: the P
 
 **Live sandbox:** [githubbox.com/aa-wilson78/ondo-perps-order-form](https://githubbox.com/aa-wilson78/ondo-perps-order-form) opens this repo in CodeSandbox.
 
+**Guidelines:** [GUIDELINES.md](GUIDELINES.md) covers token naming and governance, changing a token, components, errors, motion and accessibility.
+
 ## Structure
 
 | Folder | What's in it |
