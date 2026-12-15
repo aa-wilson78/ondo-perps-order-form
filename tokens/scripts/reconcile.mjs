@@ -3,7 +3,7 @@
 //
 // Usage: node scripts/reconcile.mjs [expected] [snapshot] [--json]
 //   expected  build/figma/variables.json (written by `npm run build`; code is the source of truth)
-//   snapshot  figma-snapshot.json (the DellKit Figma file's local variables, read by Claude Code via
+//   snapshot  figma-snapshot.json (the Figma file's local variables, read by Claude Code via
 //             the Figma MCP and saved in the same shape as variables.json)
 // Exit code 0 = in sync, 1 = drift found, 2 = bad input.
 //
@@ -72,7 +72,7 @@ const line = (x) => typeof x === 'string' ? x
   : `${x.variable}${x.mode ? ` [${x.mode}]` : ''}: ` +
     Object.entries(x).filter(([k]) => !['variable', 'mode'].includes(k)).map(([k, v]) => `${k} ${v}`).join(', ');
 
-console.log(`DellKit reconcile: ${code.size} variables in code, ${figma.size} in Figma`);
+console.log(`Perps reconcile: ${code.size} variables in code, ${figma.size} in Figma`);
 for (const [k, list] of Object.entries(f)) {
   if (!list.length) continue;
   console.log(`\n  ${label[k]} (${list.length})`);
