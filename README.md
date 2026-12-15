@@ -2,6 +2,8 @@
 
 Take-home for Ondo Finance's Senior Product Designer, Design Systems role: the Perps order form reverse-engineered into design system pieces, improved, and taken to code.
 
+**Live sandbox:** [githubbox.com/aa-wilson78/ondo-perps-order-form](https://githubbox.com/aa-wilson78/ondo-perps-order-form) opens this repo in CodeSandbox.
+
 ## Structure
 
 | Folder | What's in it |
