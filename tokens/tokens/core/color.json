@@ -19,6 +19,7 @@
     "black": { "$value": "#000000" },
     "green": { "500": { "$value": "#00b987" } },
     "red": {
+      "400": { "$value": "#ff6b64", "$description": "New. red-500 lightened in OKLCH (L 0.68 to 0.71, same hue) for danger text: red-500 measured 4.49:1 on the sunken surface." },
       "500": { "$value": "#ff5250" },
       "900": { "$value": "#3e1514", "$description": "New. Dark red to back danger feedback, matched to the lightness of orange-900 (warning background)." }
     },

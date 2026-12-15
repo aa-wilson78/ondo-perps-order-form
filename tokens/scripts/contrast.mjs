@@ -32,6 +32,7 @@ const PAIRS = [
   [[K, 'feedback/warning/text'], [K, 'feedback/warning/background'], 4.5],
   [[K, 'feedback/danger/text'], [K, 'feedback/danger/background'], 4.5],
   [[K, 'feedback/danger/text'], [K, 'surface/base'], 4.5],
+  [[K, 'feedback/danger/text'], [K, 'surface/sunken'], 4.5],
   [[P, 'trade-cta/text'], [P, 'trade-cta/long-background'], 4.5],
   [[P, 'trade-cta/text'], [P, 'trade-cta/short-background'], 4.5],
   [[K, 'action/solid/text'], [K, 'action/solid/background'], 4.5],

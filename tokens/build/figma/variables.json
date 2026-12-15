@@ -151,6 +151,18 @@
           }
         },
         {
+          "name": "color/red/400",
+          "type": "COLOR",
+          "scopes": [],
+          "description": "New. red-500 lightened in OKLCH (L 0.68 to 0.71, same hue) for danger text: red-500 measured 4.49:1 on the sunken surface.",
+          "codeSyntax": {
+            "WEB": "var(--perps-color-red-400)"
+          },
+          "values": {
+            "Value": "#ff6b64"
+          }
+        },
+        {
           "name": "color/red/500",
           "type": "COLOR",
           "scopes": [],
@@ -556,7 +568,7 @@
             "Value": {
               "alias": {
                 "collection": "Core",
-                "name": "color/red/500"
+                "name": "color/red/400"
               }
             }
           }
