@@ -1,0 +1,19 @@
+/* Demo shell only, not part of the design system. */
+.app { display: flex; gap: var(--perps-spacing-xl); min-height: 100vh; padding: var(--perps-spacing-xl); flex-wrap: wrap; }
+.app__panel { width: 320px; display: flex; flex-direction: column; gap: var(--perps-spacing-xs); color: var(--perps-text-secondary); }
+.app__title { margin: 0; font-size: var(--perps-font-size-m); font-weight: inherit; color: var(--perps-text-primary); }
+.app__note { margin: 0; }
+.app__heading { margin: var(--perps-spacing-m) 0 0; font-size: var(--perps-font-size-xs); font-weight: inherit; color: var(--perps-text-primary); }
+.app__chips { display: flex; flex-wrap: wrap; gap: var(--perps-spacing-2xs); }
+.app__chip, .app__row {
+  border: 0; border-radius: var(--perps-radius-xs);
+  background: var(--perps-surface-sunken); color: var(--perps-text-secondary);
+  font: inherit; font-size: var(--perps-font-size-xs); cursor: pointer;
+  padding: var(--perps-spacing-2xs) var(--perps-spacing-xs);
+}
+.app__chip[aria-pressed='true'], .app__row[aria-pressed='true'] { background: var(--perps-surface-lit); color: var(--perps-text-primary); }
+.app__list { display: flex; flex-direction: column; gap: var(--perps-spacing-2xs); }
+.app__row { display: flex; justify-content: space-between; text-align: left; }
+.app__expect { color: var(--perps-text-primary); }
+.app__toggle { display: flex; gap: var(--perps-spacing-xs); align-items: center; }
+.app__stage { flex: 1; display: flex; justify-content: center; align-items: flex-start; }

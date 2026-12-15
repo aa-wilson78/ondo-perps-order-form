@@ -7,7 +7,19 @@ Take-home for Ondo Finance's Senior Product Designer, Design Systems role: the P
 | Folder | What's in it |
 | --- | --- |
 | `tokens/` | Design tokens. W3C DTCG JSON is the source of truth; it builds to CSS custom properties and Figma variables. |
-| `src/` | React + TypeScript components (coming in deliverable D) |
+| `src/lib/` | Order logic: the brief's formulas and validation as pure functions, with tests |
+| `src/components/` | Primitives and composites that mirror the Figma components and their property names, plus `OrderForm` |
+| `src/App.tsx` | A state panel: the 9 Figma states, the brief's 6 example orders, and account toggles |
+
+## Run it
+
+```bash
+npm install
+npm run dev    # the form and state panel
+npm test       # order logic, form behavior, and an axe accessibility check on each state
+```
+
+Gellix can't ship in code, so the font stack falls back to Inter.
 
 ## Token principles
 

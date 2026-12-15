@@ -11,15 +11,6 @@ body {
   line-height: var(--perps-font-line-height-default);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
-}
+/* Reduced motion: each component turns off its own movement and height changes;
+   color crossfades stay at fast because they don't move anything (motion spec). */
 
-.placeholder { padding: var(--perps-spacing-xl); }
-.placeholder table { border-collapse: collapse; }
-.placeholder th, .placeholder td {
-  text-align: left;
-  padding: var(--perps-spacing-2xs) var(--perps-spacing-m) var(--perps-spacing-2xs) 0;
-  border-bottom: 1px solid var(--perps-surface-lit);
-}
-.placeholder th { color: var(--perps-text-secondary); }
