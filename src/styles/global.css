@@ -1,0 +1,25 @@
+/* Base styles. Every value comes from tokens.css (built from tokens/). */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0a0a0a;
+  color: var(--perps-text-primary);
+  font-family: var(--perps-font-family-base);
+  font-weight: var(--perps-font-weight-medium);
+  font-size: var(--perps-font-size-xs);
+  line-height: var(--perps-font-line-height-default);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+}
+
+.placeholder { padding: var(--perps-spacing-xl); }
+.placeholder table { border-collapse: collapse; }
+.placeholder th, .placeholder td {
+  text-align: left;
+  padding: var(--perps-spacing-2xs) var(--perps-spacing-m) var(--perps-spacing-2xs) 0;
+  border-bottom: 1px solid var(--perps-surface-lit);
+}
+.placeholder th { color: var(--perps-text-secondary); }
