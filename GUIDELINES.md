@@ -2,7 +2,7 @@
 
 How to use and change the tokens and components in this repo. The rules are written for designers and engineers alike: the same change should be possible from Figma or from code, and end up in both.
 
-The token naming convention and the governance rule below are mine. I authored them for Water Tower at Warner Bros. Discovery and applied them here. (Aaron Wilson)
+The token naming convention and the governance rule below are mine. I authored them for Water Tower at Warner Bros. Discovery and applied them here. I also made the system decisions this guideline records: the 8px grid with its one 4px exception, errors shown at the field with a one-tap fix, and the lighter danger red. Claude drafted the text from my working log; I reviewed it and wrote the reasoning in Layout. (Aaron Wilson)
 
 ## 1. Code is the source of truth
 
