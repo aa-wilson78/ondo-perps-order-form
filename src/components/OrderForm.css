@@ -1,0 +1,15 @@
+.perps-order-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--perps-spacing-m);
+  width: 318px; /* Figma panel width */
+  padding: var(--perps-spacing-m);
+  border-radius: var(--perps-radius-m);
+  background: var(--perps-surface-base);
+}
+.perps-order-form__group { display: flex; flex-direction: column; gap: var(--perps-spacing-xs); }
+.perps-order-form__balance { margin: 0; }
+.perps-order-form__toggles { display: flex; flex-direction: column; gap: var(--perps-spacing-xs); }
+/* The alert's gap lives inside the collapse, so a closed alert takes no space and opening it animates the gap too. */
+.perps-order-form > .perps-collapse { margin-top: calc(var(--perps-spacing-m) * -1); }
+.perps-order-form__alert { padding-top: var(--perps-spacing-m); }

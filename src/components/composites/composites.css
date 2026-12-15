@@ -1,0 +1,61 @@
+/* Layout for the composites. Primitives own their own look. */
+
+.perps-order-type-bar { display: flex; gap: var(--perps-spacing-xs); }
+.perps-order-type-bar .perps-segmented { flex: 1; }
+.perps-order-type-bar__margin { height: 32px; }
+
+.perps-leverage { display: flex; flex-direction: column; gap: var(--perps-spacing-xs); }
+.perps-leverage__label { color: var(--perps-text-primary); font-size: var(--perps-font-size-xs); }
+.perps-leverage__row { display: flex; gap: var(--perps-spacing-xs); align-items: flex-start; }
+.perps-leverage__slider {
+  flex: 1;
+  display: flex; flex-direction: column; gap: var(--perps-spacing-2xs);
+  padding-top: 12px; /* centers the 16px track on the 40px box */
+}
+.perps-leverage__range {
+  display: flex; justify-content: space-between;
+  color: var(--perps-text-secondary);
+  font-size: var(--perps-font-size-2xs);
+}
+.perps-leverage__box {
+  width: 48px; height: 40px;
+  border: 0;
+  border-radius: var(--perps-radius-s);
+  background: var(--perps-surface-sunken);
+  color: var(--perps-text-primary);
+  font: inherit;
+  font-size: var(--perps-font-size-s);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.perps-leverage__box:focus-visible { outline: 1px solid var(--perps-text-secondary); outline-offset: -1px; }
+
+.perps-tpsl { display: flex; flex-direction: column; }
+.perps-tpsl__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--perps-spacing-xs);
+  padding-top: var(--perps-spacing-xs);
+}
+
+.perps-summary {
+  display: flex; flex-direction: column; gap: var(--perps-spacing-xs);
+  padding: var(--perps-spacing-m);
+  border-radius: var(--perps-radius-s);
+  background: var(--perps-surface-sunken);
+  font-size: var(--perps-font-size-xs);
+}
+.perps-summary dl { margin: 0; }
+.perps-summary dt { color: var(--perps-text-secondary); }
+.perps-summary dd { margin: 0; }
+.perps-summary__risk { display: flex; flex-direction: column; gap: var(--perps-spacing-xs); }
+.perps-summary__liquidation, .perps-summary__margin {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: var(--perps-spacing-xs);
+}
+.perps-summary__liquidation dd { display: flex; flex-direction: column; align-items: flex-end; gap: var(--perps-spacing-2xs); }
+.perps-summary__big { font-size: var(--perps-font-size-m); font-variant-numeric: tabular-nums; }
+.perps-summary__mid { font-size: var(--perps-font-size-s); font-variant-numeric: tabular-nums; }
+.perps-summary__divider { width: 100%; margin: 0; border: 0; border-top: 1px solid var(--perps-surface-lit); }
+.perps-summary__details { display: flex; flex-direction: column; gap: var(--perps-spacing-2xs); }
+
+.perps-trade-cta { width: 100%; }
