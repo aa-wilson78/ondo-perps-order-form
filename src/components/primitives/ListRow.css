@@ -1,0 +1,9 @@
+.perps-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 16px;
+  font-size: var(--perps-font-size-xs);
+}
+.perps-list-row__label { color: var(--perps-text-primary); }
+.perps-list-row--disabled .perps-list-row__label { color: var(--perps-text-secondary); }

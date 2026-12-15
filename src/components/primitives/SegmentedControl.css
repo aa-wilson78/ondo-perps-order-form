@@ -1,0 +1,56 @@
+.perps-segmented {
+  --pad: var(--perps-spacing-2xs);
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--count), 1fr);
+  gap: var(--pad);
+  align-items: center;
+  padding: 0 var(--pad);
+  border-radius: var(--perps-radius-s);
+  background: var(--perps-surface-sunken);
+}
+.perps-segmented--sm { height: 32px; }
+.perps-segmented--md { height: 40px; }
+
+.perps-segmented__indicator {
+  position: absolute;
+  left: var(--pad);
+  width: calc((100% - var(--pad) * 2 - var(--pad) * (var(--count) - 1)) / var(--count));
+  height: calc(100% - var(--pad) * 2);
+  border-radius: var(--perps-radius-xs);
+  background: var(--perps-segmented-control-item-background-selected);
+  transform: translateX(calc(var(--index) * (100% + var(--pad))));
+  transition: transform var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+
+.perps-segmented__item {
+  position: relative; /* above the indicator */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--perps-spacing-2xs);
+  height: calc(100% - var(--pad) * 2);
+  padding: 0 var(--perps-spacing-xs);
+  border: 0;
+  border-radius: var(--perps-radius-xs);
+  background: transparent;
+  color: var(--perps-action-ghost-text);
+  font: inherit;
+  font-size: var(--perps-font-size-xs);
+  cursor: pointer;
+  transition: color var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+.perps-segmented__item.is-selected { color: var(--perps-text-primary); }
+.perps-segmented__item:disabled { cursor: not-allowed; }
+.perps-segmented__item:focus-visible { outline: 2px solid var(--perps-text-primary); outline-offset: 1px; }
+
+.perps-segmented__dot {
+  width: 6px; height: 6px; /* fixed geometry */
+  border-radius: var(--perps-radius-pill);
+  background: transparent;
+  transition: background-color var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+.perps-segmented__item--long.is-selected .perps-segmented__dot { background: var(--perps-market-positive-background); }
+.perps-segmented__item--short.is-selected .perps-segmented__dot { background: var(--perps-market-negative-background); }
+
+@media (prefers-reduced-motion: reduce) { .perps-segmented__indicator { transition: none; } }

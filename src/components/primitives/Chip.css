@@ -1,0 +1,18 @@
+.perps-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 16px;
+  padding: 0 var(--perps-spacing-2xs);
+  border-radius: var(--perps-radius-xs);
+  font-size: var(--perps-font-size-2xs);
+  line-height: var(--perps-font-line-height-default);
+  white-space: nowrap;
+  /* Motion spec 6: tone crossfades, label swaps instantly. */
+  transition:
+    background-color var(--perps-motion-duration-fast) var(--perps-motion-easing-standard),
+    color var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+.perps-chip--neutral { background: var(--perps-surface-lit); color: var(--perps-text-primary); } /* secondary was 3.6:1 here (axe) */
+.perps-chip--promo { background: var(--perps-chip-promo-background); color: var(--perps-chip-promo-text); }
+.perps-chip--warning { background: var(--perps-feedback-warning-background); color: var(--perps-feedback-warning-text); }
+.perps-chip--danger { background: var(--perps-feedback-danger-background); color: var(--perps-feedback-danger-text); }

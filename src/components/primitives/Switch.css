@@ -1,0 +1,22 @@
+.perps-switch {
+  position: relative;
+  width: 28px; height: 16px; /* fixed geometry, matches Figma Trailing */
+  padding: 0 2px;
+  border: 0;
+  border-radius: var(--perps-radius-pill);
+  background: var(--perps-surface-lit);
+  cursor: pointer;
+  transition: background-color var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+.perps-switch.is-checked { background: var(--perps-market-positive-background); }
+.perps-switch:disabled { cursor: not-allowed; background: var(--perps-action-subtle-background-disabled); }
+.perps-switch__knob {
+  display: block;
+  width: 12px; height: 12px;
+  border-radius: var(--perps-radius-pill);
+  background: var(--perps-surface-handle);
+  box-shadow: var(--perps-shadow-raised);
+  transition: transform var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+.perps-switch.is-checked .perps-switch__knob { transform: translateX(12px); }
+@media (prefers-reduced-motion: reduce) { .perps-switch__knob { transition: none; } }

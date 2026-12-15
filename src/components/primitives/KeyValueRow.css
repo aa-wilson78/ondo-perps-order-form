@@ -1,0 +1,15 @@
+.perps-kv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--perps-spacing-xs);
+  min-height: 16px;
+  font-size: var(--perps-font-size-xs);
+}
+.perps-kv__label { color: var(--perps-text-secondary); display: flex; align-items: center; gap: var(--perps-spacing-2xs); }
+.perps-kv__value { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.perps-kv__value--default { color: var(--perps-text-primary); }
+.perps-kv__value--muted { color: var(--perps-text-secondary); }
+.perps-kv__value--warning { color: var(--perps-feedback-warning-text); }
+.perps-kv__value--positive { color: var(--perps-feedback-success-text); }
+.perps-kv__value--negative { color: var(--perps-feedback-danger-text); }

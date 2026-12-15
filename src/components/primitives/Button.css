@@ -1,0 +1,53 @@
+.perps-button {
+  --bg: var(--perps-action-subtle-background);
+  --bg-hover: var(--perps-action-subtle-background-hover);
+  --bg-pressed: var(--perps-action-subtle-background-pressed);
+  --bg-disabled: var(--perps-action-subtle-background-disabled);
+  --fg: var(--perps-action-subtle-text);
+  --fg-disabled: var(--perps-market-positive-text-disabled);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--perps-spacing-xs);
+  height: 40px;
+  padding: 0 var(--perps-spacing-m);
+  border: 0;
+  border-radius: var(--perps-radius-s);
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: var(--perps-font-size-s);
+  cursor: pointer;
+  white-space: nowrap;
+  /* Motion spec 7: hover, release and block ease at fast; press is immediate (see :active). */
+  transition:
+    background-color var(--perps-motion-duration-fast) var(--perps-motion-easing-standard),
+    color var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+.perps-button--long {
+  --bg: var(--perps-trade-cta-long-background);
+  --bg-hover: var(--perps-market-positive-background-hover);
+  --bg-pressed: var(--perps-market-positive-background-pressed);
+  --bg-disabled: var(--perps-action-subtle-background-disabled);
+  --fg: var(--perps-trade-cta-text);
+}
+.perps-button--short {
+  --bg: var(--perps-trade-cta-short-background);
+  --bg-hover: var(--perps-market-negative-background-hover);
+  --bg-pressed: var(--perps-market-negative-background-pressed);
+  --bg-disabled: var(--perps-action-subtle-background-disabled);
+  --fg: var(--perps-trade-cta-text);
+}
+.perps-button--inverse {
+  --bg: var(--perps-action-solid-background);
+  --bg-hover: var(--perps-action-solid-background-hover);
+  --bg-pressed: var(--perps-action-solid-background-pressed);
+  --bg-disabled: var(--perps-action-subtle-background-disabled);
+  --fg: var(--perps-action-solid-text);
+}
+.perps-button:hover:not(:disabled) { background: var(--bg-hover); }
+.perps-button:active:not(:disabled), .perps-button.is-busy { background: var(--bg-pressed); transition-duration: 0ms; }
+.perps-button:disabled { background: var(--bg-disabled); color: var(--fg-disabled); cursor: not-allowed; }
+.perps-button.is-busy { cursor: progress; }
+.perps-button:focus-visible { outline: 2px solid var(--perps-text-primary); outline-offset: 2px; }

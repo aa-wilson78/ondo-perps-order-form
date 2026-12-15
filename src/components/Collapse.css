@@ -1,0 +1,24 @@
+.perps-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--perps-motion-duration-fast) var(--perps-motion-easing-exit),
+    opacity var(--perps-motion-duration-fast) var(--perps-motion-easing-exit);
+}
+.perps-collapse.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition:
+    grid-template-rows var(--perps-motion-duration-base) var(--perps-motion-easing-enter),
+    opacity var(--perps-motion-duration-base) var(--perps-motion-easing-enter);
+}
+.perps-collapse--fast.is-open { transition-duration: var(--perps-motion-duration-fast); }
+.perps-collapse__inner { min-height: 0; overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  /* Height is instant; the fade stays because it doesn't move anything. */
+  .perps-collapse, .perps-collapse.is-open {
+    transition: opacity var(--perps-motion-duration-fast) linear !important;
+  }
+}

@@ -1,0 +1,59 @@
+.perps-text-field { display: flex; flex-direction: column; }
+.perps-text-field__field {
+  display: flex;
+  align-items: center;
+  gap: var(--perps-spacing-xs);
+  height: 40px;
+  padding: 0 var(--perps-spacing-m);
+  border-radius: var(--perps-radius-s);
+  background: var(--perps-surface-sunken);
+  /* inset ring so the border never changes the field's size */
+  box-shadow: inset 0 0 0 1px transparent;
+  transition: box-shadow var(--perps-motion-duration-fast) var(--perps-motion-easing-standard);
+}
+.perps-text-field__field:focus-within { box-shadow: inset 0 0 0 1px var(--perps-text-secondary); }
+.perps-text-field--error .perps-text-field__field,
+.perps-text-field--error .perps-text-field__field:focus-within { box-shadow: inset 0 0 0 1px var(--perps-feedback-danger-text); }
+
+.perps-text-field__label {
+  flex: none;
+  color: var(--perps-text-secondary);
+  font-size: var(--perps-font-size-s);
+  white-space: nowrap;
+}
+.perps-text-field__input {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0; /* let flex size it, not the input's default 20-character width */
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--perps-text-primary);
+  font: inherit;
+  font-size: var(--perps-font-size-m);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.perps-text-field__input::placeholder { color: var(--perps-text-muted); }
+.perps-text-field--disabled .perps-text-field__input { color: var(--perps-text-secondary); }
+.perps-text-field__suffix { display: inline-flex; color: var(--perps-icon-secondary); }
+
+.perps-text-field__helper-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--perps-spacing-xs);
+  padding-top: var(--perps-spacing-2xs);
+  font-size: var(--perps-font-size-xs);
+}
+.perps-text-field__helper { color: var(--perps-text-secondary); }
+.perps-text-field--error .perps-text-field__helper { color: var(--perps-feedback-danger-text); }
+.perps-text-field__action {
+  flex: none;
+  padding: 0; border: 0; background: none;
+  color: var(--perps-text-primary);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
