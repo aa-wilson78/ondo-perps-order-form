@@ -87,7 +87,25 @@ A trader may place hundreds of orders a day and should never wait on motion. The
 - Collapsed content is `inert`, so it leaves the tab order. Revealing TP/SL does not move focus.
 - `text/muted` (3.0:1 on the base surface) is for placeholders only, never for information.
 
-## 10. Contributing
+## 10. Prototyping in Figma
+
+The interactive parts of the components carry their own prototype behavior, so a designer can build a clickable flow for a stakeholder in minutes without wiring each screen. I set these up in the Figma components:
+
+| Component | Interaction |
+| --- | --- |
+| Switch | Click toggles on and off |
+| SegmentedControl item | Click selects; the selected background moves to it |
+| Button | Click shows the pressed state |
+| TextField | Click moves from empty to focused |
+
+Because the behavior lives in the main component, every instance in every screen gets it for free, and a fix in one place reaches every prototype.
+
+Rules:
+- Make a component interactive when a stakeholder would expect to click it in a review. Leave display-only components (Chip, KeyValueRow) static.
+- Interactive variants use the motion tokens from section 8 (`fast 130ms` for state changes), so the prototype feels like the product.
+- A prototype shows a flow; the numbers and rules live in code. Use the live sandbox when a review needs real values.
+
+## 11. Contributing
 
 1. Check that an existing component or token can't do the job. Most requests are a new variant or a new semantic role, not a new component.
 2. Propose it with the screen it's for and the states it needs.
