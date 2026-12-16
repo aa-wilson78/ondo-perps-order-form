@@ -36,7 +36,7 @@ The rule: **core tokens stay unpublished and are only aliased; constant tokens a
 
 Add a component token only when a component needs to differ from the semantic layer, or will need to change on its own later (the trade button by side, the selected segment). Otherwise the component uses the constant.
 
-Interaction states (hover, pressed, disabled) are not authored. The build derives them from the base color in OKLCH and writes real values to CSS and Figma, so platforms that can't compute colors still get them.
+Interaction states (hover, pressed, disabled) are not authored. The build derives them from the base color in [OKLCH](https://oklch.com), a color space where changes in perceived lightness look equal to the human eye, and writes real values… and writes real values to CSS and Figma, so platforms that can't compute colors still get them.
 
 ## 4. Changing a token
 
