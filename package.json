@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "tokens": "npm --prefix tokens install && npm --prefix tokens run build"
+    "tokens": "npm --prefix tokens install && npm --prefix tokens run build",
+    "figma:parse": "figma connect parse"
   },
   "dependencies": {
     "@fontsource/inter": "^5.1.0",
@@ -16,6 +17,7 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@figma/code-connect": "^1.5.3",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@types/react": "^18.3.12",

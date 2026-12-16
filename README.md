@@ -6,6 +6,8 @@ Take-home for Ondo Finance's Senior Product Designer, Design Systems role: the P
 
 **Guidelines:** [GUIDELINES.md](GUIDELINES.md) covers token naming and governance, changing a token, components, errors, motion and accessibility.
 
+**Code Connect:** mappings for TradeCTA and LeverageControl are in `src/components/composites/*.figma.tsx` and parse cleanly (`npm run figma:parse`). They aren't published: Figma only accepts Code Connect from Organization or Enterprise plans (tested Tue 12/15 on a Professional plan).
+
 ## Structure
 
 | Folder | What's in it |
